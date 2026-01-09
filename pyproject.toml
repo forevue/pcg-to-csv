@@ -1,0 +1,12 @@
+[project]
+name = "pcg-to-csv"
+version = "0.1.0"
+description = "Extract Plan Comptable Général (PCG) from PDF to JSON/CSV"
+requires-python = ">=3.11"
+dependencies = [
+    "pdfplumber>=0.11.0",
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+extract-pcg = "extract_pcg:main"

@@ -1,0 +1,4975 @@
+{
+  "source": "https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Plans%20comptables/Plan-de-comptes-PCG-2025.pdf",
+  "description": "Plan Comptable Général (PCG) 2025 - France",
+  "account_count": 828,
+  "accounts": [
+    {
+      "number": "10",
+      "name": "Capital et réserves",
+      "class": 1,
+      "level": 2
+    },
+    {
+      "number": "11",
+      "name": "Report à nouveau",
+      "class": 1,
+      "level": 2
+    },
+    {
+      "number": "12",
+      "name": "Résultat de l'exercice",
+      "class": 1,
+      "level": 2
+    },
+    {
+      "number": "13",
+      "name": "Subventions d'investissement",
+      "class": 1,
+      "level": 2
+    },
+    {
+      "number": "14",
+      "name": "Provisions réglementées",
+      "class": 1,
+      "level": 2
+    },
+    {
+      "number": "15",
+      "name": "Provisions",
+      "class": 1,
+      "level": 2
+    },
+    {
+      "number": "16",
+      "name": "Emprunts et dettes assimilées",
+      "class": 1,
+      "level": 2
+    },
+    {
+      "number": "17",
+      "name": "Dettes rattachées à des participations",
+      "class": 1,
+      "level": 2
+    },
+    {
+      "number": "18",
+      "name": "Comptes de liaison des établissements et sociétés en participation",
+      "class": 1,
+      "level": 2
+    },
+    {
+      "number": "20",
+      "name": "Immobilisations incorporelles et frais d’établissement",
+      "class": 2,
+      "level": 2
+    },
+    {
+      "number": "21",
+      "name": "Immobilisations corporelles",
+      "class": 2,
+      "level": 2
+    },
+    {
+      "number": "22",
+      "name": "Immobilisations mises en concession",
+      "class": 2,
+      "level": 2
+    },
+    {
+      "number": "23",
+      "name": "Immobilisations en cours, avances et acomptes",
+      "class": 2,
+      "level": 2
+    },
+    {
+      "number": "26",
+      "name": "Participations et créances rattachées à des participations",
+      "class": 2,
+      "level": 2
+    },
+    {
+      "number": "27",
+      "name": "Autres immobilisations financières",
+      "class": 2,
+      "level": 2
+    },
+    {
+      "number": "28",
+      "name": "Amortissements des immobilisations",
+      "class": 2,
+      "level": 2
+    },
+    {
+      "number": "29",
+      "name": "Dépréciations des immobilisations",
+      "class": 2,
+      "level": 2
+    },
+    {
+      "number": "31",
+      "name": "Matières premières et fournitures",
+      "class": 3,
+      "level": 2
+    },
+    {
+      "number": "32",
+      "name": "Autres approvisionnements",
+      "class": 3,
+      "level": 2
+    },
+    {
+      "number": "33",
+      "name": "En-cours de production de biens",
+      "class": 3,
+      "level": 2
+    },
+    {
+      "number": "34",
+      "name": "En-cours de production de services",
+      "class": 3,
+      "level": 2
+    },
+    {
+      "number": "35",
+      "name": "Stocks de produits",
+      "class": 3,
+      "level": 2
+    },
+    {
+      "number": "36",
+      "name": "(Compte à ouvrir, le cas échéant, sous l'intitulé « Stocks provenant d'immobilisations »)",
+      "class": 3,
+      "level": 2
+    },
+    {
+      "number": "37",
+      "name": "Stocks de marchandises",
+      "class": 3,
+      "level": 2
+    },
+    {
+      "number": "38",
+      "name": "(Le compte 38 peut être utilisé pour comptabiliser les stocks en voie d'acheminement, mis en",
+      "class": 3,
+      "level": 2
+    },
+    {
+      "number": "39",
+      "name": "Dépréciations des stocks et en-cours",
+      "class": 3,
+      "level": 2
+    },
+    {
+      "number": "40",
+      "name": "Fournisseurs et comptes rattachés",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "41",
+      "name": "Clients et comptes rattachés",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "42",
+      "name": "Personnel et comptes rattachés",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "43",
+      "name": "Sécurité sociale et autres organismes sociaux",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "44",
+      "name": "État et autres collectivités publiques",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "45",
+      "name": "Groupe et associés",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "46",
+      "name": "Débiteurs divers et créditeurs divers",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "47",
+      "name": "Comptes transitoires ou d'attente",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "48",
+      "name": "Comptes de régularisation",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "49",
+      "name": "Dépréciations des comptes de tiers",
+      "class": 4,
+      "level": 2
+    },
+    {
+      "number": "50",
+      "name": "Valeurs mobilières de placement",
+      "class": 5,
+      "level": 2
+    },
+    {
+      "number": "51",
+      "name": "Banques, établissements financiers et assimilés",
+      "class": 5,
+      "level": 2
+    },
+    {
+      "number": "52",
+      "name": "Instruments financiers à terme et jetons détenus",
+      "class": 5,
+      "level": 2
+    },
+    {
+      "number": "53",
+      "name": "Caisse",
+      "class": 5,
+      "level": 2
+    },
+    {
+      "number": "58",
+      "name": "Virements internes",
+      "class": 5,
+      "level": 2
+    },
+    {
+      "number": "59",
+      "name": "Dépréciations des comptes financiers",
+      "class": 5,
+      "level": 2
+    },
+    {
+      "number": "60",
+      "name": "Achats (sauf 603)",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "61",
+      "name": "Services extérieurs",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "62",
+      "name": "Autres services extérieurs",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "63",
+      "name": "Impôts, taxes et versements assimilés",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "64",
+      "name": "Charges de personnel",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "65",
+      "name": "Autres charges de gestion courante",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "66",
+      "name": "Charges financières",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "67",
+      "name": "Charges exceptionnelles",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "68",
+      "name": "Dotations aux amortissements, aux dépréciations et aux provisions",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "69",
+      "name": "Participation des salariés - Impôts sur les bénéfices et assimilés",
+      "class": 6,
+      "level": 2
+    },
+    {
+      "number": "70",
+      "name": "Ventes de produits fabriqués, prestations de services, marchandises",
+      "class": 7,
+      "level": 2
+    },
+    {
+      "number": "71",
+      "name": "Production stockée (ou déstockage)",
+      "class": 7,
+      "level": 2
+    },
+    {
+      "number": "72",
+      "name": "Production immobilisée",
+      "class": 7,
+      "level": 2
+    },
+    {
+      "number": "74",
+      "name": "Subventions",
+      "class": 7,
+      "level": 2
+    },
+    {
+      "number": "75",
+      "name": "Autres produits de gestion courante",
+      "class": 7,
+      "level": 2
+    },
+    {
+      "number": "76",
+      "name": "Produits financiers",
+      "class": 7,
+      "level": 2
+    },
+    {
+      "number": "77",
+      "name": "Produits exceptionnels",
+      "class": 7,
+      "level": 2
+    },
+    {
+      "number": "78",
+      "name": "Reprises sur amortissements, dépréciations et provisions",
+      "class": 7,
+      "level": 2
+    },
+    {
+      "number": "101",
+      "name": "Capital",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "102",
+      "name": "Fonds fiduciaires",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "104",
+      "name": "Primes liées au capital",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "105",
+      "name": "Écarts de réévaluation",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "106",
+      "name": "Réserves",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "107",
+      "name": "Écart d'équivalence",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "108",
+      "name": "Compte de l'exploitant",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "109",
+      "name": "Actionnaires : capital souscrit - non appelé",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "110",
+      "name": "Report à nouveau - solde créditeur",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "119",
+      "name": "Report à nouveau - solde débiteur",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "120",
+      "name": "Résultat de l'exercice - bénéfice",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "129",
+      "name": "Résultat de l'exercice – perte",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "131",
+      "name": "Subventions d'investissement octroyées",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "139",
+      "name": "Subventions d'investissement inscrites au compte de résultat",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "143",
+      "name": "Provisions réglementées pour hausse de prix",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "145",
+      "name": "Amortissements dérogatoires",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "148",
+      "name": "Autres provisions réglementées",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "151",
+      "name": "Provisions pour risques",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "152",
+      "name": "Provisions pour charges",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "161",
+      "name": "Emprunts obligataires convertibles",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "162",
+      "name": "Obligations représentatives de passifs nets remis en fiducie",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "163",
+      "name": "Autres emprunts obligataires",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "164",
+      "name": "Emprunts auprès des établissements de crédit",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "165",
+      "name": "Dépôts et cautionnements reçus",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "166",
+      "name": "Participation des salariés aux résultats",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "167",
+      "name": "Emprunts et dettes assortis de conditions particulières",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "168",
+      "name": "Autres emprunts et dettes assimilées",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "169",
+      "name": "Primes de remboursement des emprunts",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "171",
+      "name": "Dettes rattachées à des participations - groupe",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "174",
+      "name": "Dettes rattachées à des participations - hors groupe",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "178",
+      "name": "Dettes rattachées à des sociétés en participation",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "181",
+      "name": "Comptes de liaison des établissements",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "186",
+      "name": "Biens et prestations de services échangés entre établissements - charges",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "187",
+      "name": "Biens et prestations de services échangés entre établissements - produits",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "188",
+      "name": "Comptes de liaison des sociétés en participation",
+      "class": 1,
+      "level": 3
+    },
+    {
+      "number": "201",
+      "name": "Frais d'établissement",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "203",
+      "name": "Frais de développement",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "205",
+      "name": "Concessions et droits similaires, brevets, licences, marques, procédés, solutions",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "206",
+      "name": "Droit au bail",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "207",
+      "name": "Fonds commercial",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "208",
+      "name": "Autres immobilisations incorporelles",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "211",
+      "name": "Terrains",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "212",
+      "name": "Agencements et aménagements de terrains (même ventilation que celle du compte 211)",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "213",
+      "name": "Constructions",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "214",
+      "name": "Constructions sur sol d'autrui (même ventilation que celle du compte 213)",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "215",
+      "name": "Installations techniques, matériels et outillages industriels",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "218",
+      "name": "Autres immobilisations corporelles",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "229",
+      "name": "Droits du concédant",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "231",
+      "name": "Immobilisations corporelles en cours",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "232",
+      "name": "Immobilisations incorporelles en cours",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "237",
+      "name": "Avances et acomptes versés sur commandes d'immobilisations incorporelles",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "238",
+      "name": "Avances et acomptes versés sur commandes d'immobilisations corporelles",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "261",
+      "name": "Titres de participation",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "262",
+      "name": "Titres évalués par équivalence",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "266",
+      "name": "Autres formes de participation",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "267",
+      "name": "Créances rattachées à des participations",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "268",
+      "name": "Créances rattachées à des sociétés en participation",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "269",
+      "name": "Versements restant à effectuer sur titres de participation non libérés",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "271",
+      "name": "Titres immobilisés autres que les titres immobilisés de l'activité de portefeuille (droit de",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "272",
+      "name": "Titres immobilisés (droit de créance)",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "273",
+      "name": "Titres immobilisés de l'activité de portefeuille",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "274",
+      "name": "Prêts",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "275",
+      "name": "Dépôts et cautionnements versés",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "276",
+      "name": "Autres créances immobilisées",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "277",
+      "name": "Actions propres ou parts propres",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "278",
+      "name": "Mali de fusion sur actifs financiers",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "279",
+      "name": "Versements restant à effectuer sur titres immobilisés non libérés",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "280",
+      "name": "Amortissements des immobilisations incorporelles et des frais d’établissement (même",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "281",
+      "name": "Amortissements des immobilisations corporelles (même ventilation que celle du compte",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "282",
+      "name": "Amortissements des immobilisations mises en concession",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "290",
+      "name": "Dépréciations des immobilisations incorporelles",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "291",
+      "name": "Dépréciations des immobilisations corporelles",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "292",
+      "name": "Dépréciations des immobilisations mises en concession",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "293",
+      "name": "Dépréciations des immobilisations en cours",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "296",
+      "name": "Dépréciations des participations et créances rattachées à des participations",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "297",
+      "name": "Dépréciations des autres immobilisations financières",
+      "class": 2,
+      "level": 3
+    },
+    {
+      "number": "321",
+      "name": "Matières consommables",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "322",
+      "name": "Fournitures consommables",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "326",
+      "name": "Emballages",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "331",
+      "name": "Produits en cours",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "335",
+      "name": "Travaux en cours",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "341",
+      "name": "Études en cours",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "345",
+      "name": "Prestations de services en cours",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "351",
+      "name": "Produits intermédiaires",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "355",
+      "name": "Produits finis",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "358",
+      "name": "Produits résiduels ou matières de récupération",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "391",
+      "name": "Dépréciations des matières premières et fournitures",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "392",
+      "name": "Dépréciations des autres approvisionnements",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "393",
+      "name": "Dépréciations des en-cours de production de biens",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "394",
+      "name": "Dépréciations des en-cours de production de services",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "395",
+      "name": "Dépréciations des stocks de produits",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "397",
+      "name": "Dépréciations des stocks de marchandises",
+      "class": 3,
+      "level": 3
+    },
+    {
+      "number": "401",
+      "name": "Fournisseurs",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "403",
+      "name": "Fournisseurs - Effets à payer",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "404",
+      "name": "Fournisseurs d'immobilisations",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "405",
+      "name": "Fournisseurs d'immobilisations - Effets à payer",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "408",
+      "name": "Fournisseurs - Factures non parvenues",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "409",
+      "name": "Fournisseurs débiteurs",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "411",
+      "name": "Clients",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "413",
+      "name": "Clients - Effets à recevoir",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "416",
+      "name": "Clients douteux ou litigieux",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "418",
+      "name": "Clients - Produits non encore facturés",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "419",
+      "name": "Clients créditeurs",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "421",
+      "name": "Personnel - Rémunérations dues",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "422",
+      "name": "Comité social et économique",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "424",
+      "name": "Participation des salariés aux résultats",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "425",
+      "name": "Personnel - Avances et acomptes et autres comptes débiteurs",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "426",
+      "name": "Personnel - Dépôts",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "427",
+      "name": "Personnel - Oppositions",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "428",
+      "name": "Personnel - Charges à payer",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "431",
+      "name": "Sécurité sociale",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "437",
+      "name": "Autres organismes sociaux",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "438",
+      "name": "Organismes sociaux - Charges à payer",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "439",
+      "name": "Organismes sociaux - Produits à recevoir",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "441",
+      "name": "État - Subventions et aides à recevoir",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "442",
+      "name": "Contributions, impôts et taxes recouvrés pour le compte de l'État",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "444",
+      "name": "État - Impôts sur les bénéfices",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "445",
+      "name": "État - Taxes sur le chiffre d'affaires",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "446",
+      "name": "Obligations cautionnées",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "447",
+      "name": "Autres impôts, taxes et versements assimilés",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "448",
+      "name": "État - Charges à payer et produits à recevoir",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "449",
+      "name": "Quotas d’émission à acquérir",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "451",
+      "name": "Groupe",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "455",
+      "name": "Associés - Comptes courants",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "456",
+      "name": "Associés - Opérations sur le capital",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "457",
+      "name": "Associés - Dividendes à payer",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "458",
+      "name": "Associés - Opérations faites en commun et en GIE",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "462",
+      "name": "Créances sur cessions d'immobilisations",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "464",
+      "name": "Dettes sur acquisitions de valeurs mobilières de placement",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "465",
+      "name": "Créances sur cessions de valeurs mobilières de placement",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "467",
+      "name": "Divers comptes débiteurs et produits à recevoir",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "468",
+      "name": "Divers comptes créditeurs et charges à payer",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "471",
+      "name": "à 473 Comptes d'attente",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "474",
+      "name": "Différences d’évaluation – Actif",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "475",
+      "name": "Différences d’évaluation – Passif",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "476",
+      "name": "Différence de conversion - Actif",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "477",
+      "name": "Différences de conversion - Passif",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "478",
+      "name": "Autres comptes transitoires",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "481",
+      "name": "Frais d’émission des emprunts",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "486",
+      "name": "Charges constatées d'avance",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "487",
+      "name": "Produits constatés d'avance",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "488",
+      "name": "Comptes de répartition périodique des charges et des produits",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "491",
+      "name": "Dépréciations des comptes de clients",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "495",
+      "name": "Dépréciations des comptes du groupe et des associés",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "496",
+      "name": "Dépréciations des comptes de débiteurs divers",
+      "class": 4,
+      "level": 3
+    },
+    {
+      "number": "502",
+      "name": "Actions propres",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "503",
+      "name": "Actions",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "504",
+      "name": "Autres titres conférant un droit de propriété",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "505",
+      "name": "Obligations et bons émis par la société et rachetés par elle",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "506",
+      "name": "Obligations",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "507",
+      "name": "Bons du Trésor et bons de caisse à court terme",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "508",
+      "name": "Autres valeurs mobilières de placement et autres créances assimilées",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "509",
+      "name": "Versements restant à effectuer sur valeurs mobilières de placement non libérées",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "511",
+      "name": "Valeurs à l'encaissement",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "512",
+      "name": "Banques",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "517",
+      "name": "Autres organismes financiers",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "518",
+      "name": "Intérêts courus",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "519",
+      "name": "Concours bancaires courants",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "521",
+      "name": "Instruments financiers à terme",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "522",
+      "name": "Jetons détenus",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "523",
+      "name": "Jetons auto-détenus",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "524",
+      "name": "Jetons empruntés",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "590",
+      "name": "Dépréciations des valeurs mobilières de placement",
+      "class": 5,
+      "level": 3
+    },
+    {
+      "number": "601",
+      "name": "Achats stockés - Matières premières et fournitures",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "602",
+      "name": "Achats stockés - Autres approvisionnements",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "603",
+      "name": "Variation des stocks d'approvisionnements et de marchandises",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "604",
+      "name": "Achats d'études et prestations de services",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "605",
+      "name": "Achats de matériel, équipements et travaux",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "606",
+      "name": "Achats non stockés de matière et fournitures",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "607",
+      "name": "Achats de marchandises",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "608",
+      "name": "(Compte réservé, le cas échéant, au regroupement des frais accessoires incorporés aux",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "609",
+      "name": "Rabais, remises et ristournes obtenus sur achats (même ventilation que celle du compte",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "611",
+      "name": "Sous-traitance générale",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "612",
+      "name": "Redevances de crédit-bail",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "613",
+      "name": "Locations",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "614",
+      "name": "Charges locatives et de copropriété",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "615",
+      "name": "Entretien et réparation",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "616",
+      "name": "Primes d'assurances",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "617",
+      "name": "Études et recherches",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "618",
+      "name": "Divers",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "619",
+      "name": "Rabais, remises et ristournes obtenus sur services extérieurs",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "621",
+      "name": "Personnel extérieur à l'entité",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "622",
+      "name": "Rémunérations d'intermédiaires et honoraires",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "623",
+      "name": "Publicité, publications, relations publiques",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "624",
+      "name": "Transports de biens et transports collectifs du personnel",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "625",
+      "name": "Déplacements, missions et réceptions",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "626",
+      "name": "Frais postaux et de télécommunications",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "627",
+      "name": "Services bancaires et assimilés",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "628",
+      "name": "Divers",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "629",
+      "name": "Rabais, remises et ristournes obtenus sur autres services extérieurs",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "631",
+      "name": "Impôts, taxes et versements assimilés sur rémunérations (administrations des impôts)",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "633",
+      "name": "Impôts, taxes et versements assimilés sur rémunérations (autres organismes)",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "635",
+      "name": "Autres impôts, taxes et versements assimilés (administrations des impôts)",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "637",
+      "name": "Autres impôts, taxes et versements assimilés (autres organismes)",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "638",
+      "name": "Rappel d’impôts (autres qu’impôts sur les bénéfices)",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "641",
+      "name": "Rémunérations du personnel",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "644",
+      "name": "Rémunération du travail de l'exploitant",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "645",
+      "name": "Cotisations de sécurité sociale et de prévoyance",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "646",
+      "name": "Cotisations sociales personnelles de l'exploitant",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "647",
+      "name": "Autres cotisations sociales",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "648",
+      "name": "Autres charges de personnel",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "649",
+      "name": "Remboursements de charges de personnel",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "651",
+      "name": "Redevances pour concessions, brevets, licences, marques, procédés, solutions",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "653",
+      "name": "Rémunérations de l’activité des administrateurs et des gérants",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "654",
+      "name": "Pertes sur créances irrécouvrables",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "655",
+      "name": "Quote-part de résultat sur opérations faites en commun",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "656",
+      "name": "Pertes de change sur créances et dettes commerciales",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "657",
+      "name": "Valeurs comptables des immobilisations incorporelles et corporelles cédées",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "658",
+      "name": "Pénalités et autres charges",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "661",
+      "name": "Charges d'intérêts",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "664",
+      "name": "Pertes sur créances liées à des participations",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "665",
+      "name": "Escomptes accordés",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "666",
+      "name": "Pertes de change financières",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "667",
+      "name": "Charges sur cession d’éléments financiers",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "668",
+      "name": "Autres charges financières",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "672",
+      "name": "(Compte à la disposition des entités pour enregistrer, en cours d'exercice, les charges",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "678",
+      "name": "Autres charges exceptionnelles",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "681",
+      "name": "Dotations aux amortissements, aux dépréciations et aux provisions (à inscrire dans les",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "686",
+      "name": "Dotations aux amortissements, aux dépréciations et aux provisions (à inscrire dans les",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "687",
+      "name": "Dotations aux amortissements, aux dépréciations et aux provisions (à inscrire dans les",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "691",
+      "name": "Participation des salariés aux résultats",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "695",
+      "name": "Impôts sur les bénéfices",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "696",
+      "name": "Suppléments d'impôt sur les sociétés liés aux distributions",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "698",
+      "name": "Intégration fiscale",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "699",
+      "name": "Produits - Reports en arrière des déficits",
+      "class": 6,
+      "level": 3
+    },
+    {
+      "number": "701",
+      "name": "Ventes de produits finis",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "702",
+      "name": "Ventes de produits intermédiaires",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "703",
+      "name": "Ventes de produits résiduels",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "704",
+      "name": "Travaux",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "705",
+      "name": "Études",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "706",
+      "name": "Prestations de services",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "707",
+      "name": "Ventes de marchandises",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "708",
+      "name": "Produits des activités annexes",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "709",
+      "name": "Rabais, remises et ristournes accordés",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "713",
+      "name": "Variation des stocks des en-cours de production et de produits",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "721",
+      "name": "Immobilisations incorporelles",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "722",
+      "name": "Immobilisations corporelles",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "741",
+      "name": "Subventions d’exploitation",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "742",
+      "name": "Subventions d’équilibre",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "747",
+      "name": "Quote-part des subventions d’investissement virée au résultat de l’exercice",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "751",
+      "name": "Redevances pour concessions, brevets, licences, marques, procédés, solutions",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "752",
+      "name": "Revenus des immeubles non affectés à des activités professionnelles",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "753",
+      "name": "Rémunérations de l’activité des administrateurs et des gérants",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "754",
+      "name": "Ristournes perçues des coopératives provenant des excédents",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "755",
+      "name": "Quote-part de résultat sur opérations faites en commun",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "756",
+      "name": "Gains de change sur créances et dettes commerciales",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "757",
+      "name": "Produits des cessions d’immobilisations incorporelles et corporelles",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "758",
+      "name": "Indemnités et autres produits",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "761",
+      "name": "Produits de participations",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "762",
+      "name": "Produits des autres immobilisations financières",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "763",
+      "name": "Revenus des autres créances",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "764",
+      "name": "Revenus des valeurs mobilières de placement",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "765",
+      "name": "Escomptes obtenus",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "766",
+      "name": "Gains de change financiers",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "767",
+      "name": "Produits sur cession d’éléments financiers",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "768",
+      "name": "Autres produits financiers",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "772",
+      "name": "(Compte à la disposition des entités pour enregistrer, en cours d'exercice, les produits",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "778",
+      "name": "Autres produits exceptionnels",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "781",
+      "name": "Reprises sur amortissements, dépréciations et provisions (à inscrire dans les produits",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "786",
+      "name": "Reprises sur dépréciations et provisions (à inscrire dans les produits financiers)",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "787",
+      "name": "Reprises sur dépréciations et provisions (à inscrire dans les produits exceptionnels)",
+      "class": 7,
+      "level": 3
+    },
+    {
+      "number": "1011",
+      "name": "Capital souscrit - non appelé",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1012",
+      "name": "Capital souscrit - appelé, non versé",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1013",
+      "name": "Capital souscrit - appelé, versé",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1018",
+      "name": "Capital souscrit soumis à des réglementations particulières",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1041",
+      "name": "Primes d'émission",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1042",
+      "name": "Primes de fusion",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1043",
+      "name": "Primes d'apport",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1044",
+      "name": "Primes de conversion d'obligations en actions",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1045",
+      "name": "Bons de souscription d'actions",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1061",
+      "name": "Réserve légale",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1062",
+      "name": "Réserves indisponibles",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1063",
+      "name": "Réserves statutaires ou contractuelles",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1064",
+      "name": "Réserves réglementées",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1068",
+      "name": "Autres réserves",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1209",
+      "name": "Acomptes sur dividendes",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1511",
+      "name": "Provisions pour litiges",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1512",
+      "name": "Provisions pour garanties données aux clients",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1514",
+      "name": "Provisions pour amendes et pénalités",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1515",
+      "name": "Provisions pour pertes de change",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1516",
+      "name": "Provisions pour pertes sur contrats",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1518",
+      "name": "Autres provisions pour risques",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1521",
+      "name": "Provisions pour pensions et obligations similaires",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1522",
+      "name": "Provisions pour restructurations",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1523",
+      "name": "Provisions pour impôts",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1524",
+      "name": "Provisions pour renouvellement des immobilisations - entreprises",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1525",
+      "name": "Provisions pour gros entretien ou grandes révisions",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1526",
+      "name": "Provisions pour remise en état",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1527",
+      "name": "Autres provisions pour charges",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1618",
+      "name": "Intérêts courus sur emprunts obligataires convertibles",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1638",
+      "name": "Intérêts courus sur autres emprunts obligataires",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1648",
+      "name": "Intérêts courus sur emprunts auprès des établissements de crédit",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1651",
+      "name": "Dépôts",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1655",
+      "name": "Cautionnements",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1658",
+      "name": "Intérêts courus sur dépôts et cautionnements reçus",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1661",
+      "name": "Comptes bloqués",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1662",
+      "name": "Fonds de participation",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1668",
+      "name": "Intérêts courus sur participation des salariés aux résultats",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1671",
+      "name": "Émissions de titres participatifs",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1674",
+      "name": "Avances conditionnées de l'État",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1675",
+      "name": "Emprunts participatifs",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1681",
+      "name": "Autres emprunts",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1685",
+      "name": "Rentes viagères capitalisées",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1687",
+      "name": "Autres dettes",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "1688",
+      "name": "Intérêts courus sur autres emprunts et dettes assimilées",
+      "class": 1,
+      "level": 4
+    },
+    {
+      "number": "2011",
+      "name": "Frais de constitution",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2012",
+      "name": "Frais de premier établissement",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2013",
+      "name": "Frais d'augmentation de capital et d'opérations diverses - fusions, scissions,",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2081",
+      "name": "Mali de fusion sur actifs incorporels",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2111",
+      "name": "Terrains nus",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2112",
+      "name": "Terrains aménagés",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2113",
+      "name": "Sous-sols et sur-sols",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2114",
+      "name": "Terrains de carrières (Tréfonds)",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2115",
+      "name": "Terrains bâtis",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2131",
+      "name": "Bâtiments",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2135",
+      "name": "Installations générales - agencements - aménagements des constructions",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2138",
+      "name": "Ouvrages d'infrastructure",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2151",
+      "name": "Installations complexes spécialisées",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2153",
+      "name": "Installations à caractère spécifique",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2154",
+      "name": "Matériels industriels",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2155",
+      "name": "Outillages industriels",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2157",
+      "name": "Agencements et aménagements des matériels et outillages industriels",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2181",
+      "name": "Installations générales, agencements, aménagements divers",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2182",
+      "name": "Matériel de transport",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2183",
+      "name": "Matériel de bureau et matériel informatique",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2184",
+      "name": "Mobilier",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2185",
+      "name": "Cheptel",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2186",
+      "name": "Emballages récupérables",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2187",
+      "name": "Mali de fusion sur actifs corporels",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2611",
+      "name": "Actions",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2618",
+      "name": "Autres titres",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2661",
+      "name": "Droits représentatifs d'actifs nets remis en fiducie",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2671",
+      "name": "Créances rattachées à des participations - groupe",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2674",
+      "name": "Créances rattachées à des participations - hors groupe",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2675",
+      "name": "Versements représentatifs d'apports non capitalisés - appel de fonds",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2676",
+      "name": "Avances consolidables",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2677",
+      "name": "Autres créances rattachées à des participations",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2678",
+      "name": "Intérêts courus",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2681",
+      "name": "Principal",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2688",
+      "name": "Intérêts courus",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2711",
+      "name": "Actions",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2718",
+      "name": "Autres titres",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2721",
+      "name": "Obligations",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2722",
+      "name": "Bons",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2741",
+      "name": "Prêts participatifs",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2742",
+      "name": "Prêts aux associés",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2743",
+      "name": "Prêts au personnel",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2748",
+      "name": "Autres prêts",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2751",
+      "name": "Dépôts",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2755",
+      "name": "Cautionnements",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2761",
+      "name": "Créances diverses",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2768",
+      "name": "Intérêts courus",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2771",
+      "name": "Actions propres ou parts propres",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2772",
+      "name": "Actions propres ou parts propres en voie d’annulation",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2801",
+      "name": "Frais d'établissement (même ventilation que celle du compte 201)",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2803",
+      "name": "Frais de développement",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2805",
+      "name": "Concessions et droits similaires, brevets, licences, solutions informatiques,",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2806",
+      "name": "Droit au bail",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2807",
+      "name": "Fonds commercial",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2808",
+      "name": "Autres immobilisations incorporelles",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2812",
+      "name": "Agencements, aménagements de terrains (même ventilation que celle du",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2813",
+      "name": "Constructions (même ventilation que celle du compte 213)",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2814",
+      "name": "Constructions sur sol d'autrui (même ventilation que celle du compte 214)",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2815",
+      "name": "Installations, matériel et outillage industriels (même ventilation que celle du",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2818",
+      "name": "Autres immobilisations corporelles (même ventilation que celle du compte 218)",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2901",
+      "name": "Frais d’établissement",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2903",
+      "name": "Frais de développement",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2905",
+      "name": "Marques, procédés, droits et valeurs similaires",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2906",
+      "name": "Droit au bail",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2907",
+      "name": "Fonds commercial",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2908",
+      "name": "Autres immobilisations incorporelles",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2911",
+      "name": "Terrains",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2912",
+      "name": "Agencements et aménagements de terrains",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2913",
+      "name": "Constructions",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2914",
+      "name": "Constructions sur sol d'autrui",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2915",
+      "name": "Installations techniques, matériels et outillages industriels",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2918",
+      "name": "Autres immobilisations corporelles",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2931",
+      "name": "Immobilisations corporelles en cours",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2932",
+      "name": "Immobilisations incorporelles en cours",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2961",
+      "name": "Titres de participation",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2962",
+      "name": "Titres évalués par équivalence",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2966",
+      "name": "Autres formes de participation",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2967",
+      "name": "Créances rattachées à des participations (même ventilation que celle du compte",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2968",
+      "name": "Créances rattachées à des sociétés en participation (même ventilation que celle",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2971",
+      "name": "Titres immobilisés autres que les titres immobilisés de l'activité de portefeuille",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2972",
+      "name": "Titres immobilisés (droit de créance)",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2973",
+      "name": "Titres immobilisés de l'activité de portefeuille",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2974",
+      "name": "Prêts",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2975",
+      "name": "Dépôts et cautionnements versés",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "2976",
+      "name": "Autres créances immobilisées",
+      "class": 2,
+      "level": 4
+    },
+    {
+      "number": "3221",
+      "name": "Combustibles",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3222",
+      "name": "Produits d'entretien",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3223",
+      "name": "Fournitures d'atelier et d'usine",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3224",
+      "name": "Fournitures de magasin",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3225",
+      "name": "Fournitures de bureau",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3261",
+      "name": "Emballages perdus",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3265",
+      "name": "Emballages récupérables non identifiables",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3267",
+      "name": "Emballages à usage mixte",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3581",
+      "name": "Déchets",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3585",
+      "name": "Rebuts",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "3586",
+      "name": "Matières de récupération",
+      "class": 3,
+      "level": 4
+    },
+    {
+      "number": "4011",
+      "name": "Fournisseurs - Achats de biens et prestations de services",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4017",
+      "name": "Fournisseurs - Retenues de garantie",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4041",
+      "name": "Fournisseurs - Achats d'immobilisations",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4047",
+      "name": "Fournisseurs d'immobilisations - Retenues de garantie",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4081",
+      "name": "Fournisseurs",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4084",
+      "name": "Fournisseurs d'immobilisations",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4088",
+      "name": "Fournisseurs - Intérêts courus",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4091",
+      "name": "Fournisseurs - Avances et acomptes versés sur commandes",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4096",
+      "name": "Fournisseurs - Créances pour emballages et matériel à rendre",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4097",
+      "name": "Fournisseurs - Autres avoirs",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4098",
+      "name": "Rabais, remises, ristournes à obtenir et autres avoirs non encore reçus",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4111",
+      "name": "Clients - Ventes de biens ou de prestations de services",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4117",
+      "name": "Clients - Retenues de garantie",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4181",
+      "name": "Clients - Factures à établir",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4188",
+      "name": "Clients - Intérêts courus",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4191",
+      "name": "Clients - Avances et acomptes reçus sur commandes",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4196",
+      "name": "Clients - Dettes sur emballages et matériels consignés",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4197",
+      "name": "Clients - Autres avoirs",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4198",
+      "name": "Rabais, remises, ristournes à accorder et autres avoirs à établir",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4246",
+      "name": "Réserve spéciale",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4248",
+      "name": "Comptes courants",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4282",
+      "name": "Dettes provisionnées pour congés à payer",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4284",
+      "name": "Dettes provisionnées pour participation des salariés aux résultats",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4286",
+      "name": "Autres charges à payer",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4382",
+      "name": "Charges sociales sur congés à payer",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4386",
+      "name": "Autres charges à payer",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4421",
+      "name": "Prélèvements à la source (Impôt sur le revenu)",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4422",
+      "name": "Prélèvements forfaitaires non libératoires",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4423",
+      "name": "Retenues et prélèvements sur les distributions",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4452",
+      "name": "TVA due intracommunautaire",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4455",
+      "name": "Taxes sur le chiffre d'affaires à décaisser",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4456",
+      "name": "Taxes sur le chiffre d'affaires déductibles",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4457",
+      "name": "Taxes sur le chiffre d'affaires collectées",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4458",
+      "name": "Taxes sur le chiffre d'affaires à régulariser ou en attente",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4481",
+      "name": "État - Charges à Payer",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4482",
+      "name": "État - Produits à recevoir",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4551",
+      "name": "Principal",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4558",
+      "name": "Intérêts courus",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4561",
+      "name": "Associés - Comptes d'apport en société",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4562",
+      "name": "Apporteurs - Capital appelé, non versé",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4563",
+      "name": "Associés - Versements reçus sur augmentation de capital",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4564",
+      "name": "Associés - Versements anticipés",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4566",
+      "name": "Actionnaires défaillants",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4567",
+      "name": "Associés - Capital à rembourser",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4581",
+      "name": "Opérations courantes",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4588",
+      "name": "Intérêts courus",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4741",
+      "name": "Différences d'évaluation sur instruments financiers à terme - Actif",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4742",
+      "name": "Différences d'évaluation sur jetons détenus - Actif",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4746",
+      "name": "Différences d’évaluation de jetons sur des passifs - Actif",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4751",
+      "name": "Différences d'évaluation sur instruments financiers à terme - Passif",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4752",
+      "name": "Différences d'évaluation sur jetons détenus - Passif",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4756",
+      "name": "Différences d’évaluation de jetons sur des passifs - Passif",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4761",
+      "name": "Diminution des créances",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4762",
+      "name": "Augmentation des dettes",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4768",
+      "name": "Différences compensées par couverture de change",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4771",
+      "name": "Augmentation des créances",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4772",
+      "name": "Diminution des dettes",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4778",
+      "name": "Différences compensées par couverture de change",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4781",
+      "name": "Mali de fusion sur actif circulant",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4871",
+      "name": "Produits constatés d’avance sur jetons émis",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4886",
+      "name": "Charges",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4887",
+      "name": "Produits",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4951",
+      "name": "Comptes du groupe",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4955",
+      "name": "Comptes courants des associés",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4958",
+      "name": "Opérations faites en commun et en GIE",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4962",
+      "name": "Créances sur cessions d'immobilisations",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4965",
+      "name": "Créances sur cessions de valeurs mobilières de placement",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "4967",
+      "name": "Autres comptes débiteurs",
+      "class": 4,
+      "level": 4
+    },
+    {
+      "number": "5021",
+      "name": "Actions destinées à être attribuées aux employés et affectées à des plans",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5022",
+      "name": "Actions disponibles pour être attribuées aux employés ou pour la régularisation",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5031",
+      "name": "Titres cotés",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5035",
+      "name": "Titres non cotés",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5061",
+      "name": "Titres cotés",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5065",
+      "name": "Titres non cotés",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5081",
+      "name": "Autres valeurs mobilières",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5082",
+      "name": "Bons de souscription",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5088",
+      "name": "Intérêts courus sur obligations, bons et valeurs assimilés",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5111",
+      "name": "Coupons échus à l'encaissement",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5112",
+      "name": "Chèques à encaisser",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5113",
+      "name": "Effets à l'encaissement",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5114",
+      "name": "Effets à l'escompte",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5121",
+      "name": "Comptes en euros",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5124",
+      "name": "Comptes en devises",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5181",
+      "name": "Intérêts courus à payer",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5188",
+      "name": "Intérêts courus à recevoir",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5191",
+      "name": "Crédit de mobilisation de créances commerciales",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5193",
+      "name": "Mobilisation de créances nées à l'étranger",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5198",
+      "name": "Intérêts courus sur concours bancaires courants",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5903",
+      "name": "Actions",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5904",
+      "name": "Autres titres conférant un droit de propriété",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5906",
+      "name": "Obligations",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "5908",
+      "name": "Autres valeurs mobilières de placement et créances assimilées",
+      "class": 5,
+      "level": 4
+    },
+    {
+      "number": "6021",
+      "name": "Matières consommables",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6022",
+      "name": "Fournitures consommables",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6026",
+      "name": "Emballages",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6031",
+      "name": "Variation des stocks de matières premières et fournitures",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6032",
+      "name": "Variation des stocks des autres approvisionnements",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6037",
+      "name": "Variation des stocks de marchandises",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6061",
+      "name": "Fournitures non stockables (eau, énergie, etc.)",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6063",
+      "name": "Fournitures d'entretien et de petit équipement",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6064",
+      "name": "Fournitures administratives",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6068",
+      "name": "Autres matières et fournitures",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6098",
+      "name": "Rabais, remises et ristournes non affectés",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6122",
+      "name": "Crédit-bail mobilier",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6125",
+      "name": "Crédit-bail immobilier",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6132",
+      "name": "Locations immobilières",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6135",
+      "name": "Locations mobilières",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6152",
+      "name": "Entretien et réparation sur biens immobiliers",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6155",
+      "name": "Entretien et réparation sur biens mobiliers",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6156",
+      "name": "Maintenance",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6161",
+      "name": "Multirisques",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6162",
+      "name": "Assurance obligatoire dommage construction",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6163",
+      "name": "Assurance - transport",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6164",
+      "name": "Risques d'exploitation",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6165",
+      "name": "Insolvabilité clients",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6181",
+      "name": "Documentation générale",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6183",
+      "name": "Documentation technique",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6185",
+      "name": "Frais de colloques, séminaires, conférences",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6211",
+      "name": "Personnel intérimaire",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6214",
+      "name": "Personnel détaché ou prêté à l'entité",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6221",
+      "name": "Commissions et courtages sur achats",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6222",
+      "name": "Commissions et courtages sur ventes",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6224",
+      "name": "Rémunérations des transitaires",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6225",
+      "name": "Rémunérations d'affacturage",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6226",
+      "name": "Honoraires",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6227",
+      "name": "Frais d'actes et de contentieux",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6228",
+      "name": "Divers",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6231",
+      "name": "Annonces et insertions",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6232",
+      "name": "Échantillons",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6233",
+      "name": "Foires et expositions",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6234",
+      "name": "Cadeaux à la clientèle",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6235",
+      "name": "Primes",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6236",
+      "name": "Catalogues et imprimés",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6237",
+      "name": "Publications",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6238",
+      "name": "Divers (pourboires, dons courants)",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6241",
+      "name": "Transports sur achats",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6242",
+      "name": "Transports sur ventes",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6243",
+      "name": "Transports entre établissements ou chantiers",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6244",
+      "name": "Transports administratifs",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6247",
+      "name": "Transports collectifs du personnel",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6248",
+      "name": "Divers",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6251",
+      "name": "Voyages et déplacements",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6255",
+      "name": "Frais de déménagement",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6256",
+      "name": "Missions",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6257",
+      "name": "Réceptions",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6271",
+      "name": "Frais sur titres (achat, vente, garde)",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6272",
+      "name": "Commissions et frais sur émission d'emprunts",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6275",
+      "name": "Frais sur effets",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6276",
+      "name": "Location de coffres",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6278",
+      "name": "Autres frais et commissions sur prestations de services",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6281",
+      "name": "Concours divers (cotisations)",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6284",
+      "name": "Frais de recrutement de personnel",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6311",
+      "name": "Taxe sur les salaires",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6314",
+      "name": "Cotisation pour défaut d'investissement obligatoire dans la construction",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6318",
+      "name": "Autres",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6331",
+      "name": "Versement de transport",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6332",
+      "name": "Allocations logement",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6333",
+      "name": "Contribution unique des employeurs à la formation professionnelle",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6334",
+      "name": "Participation des employeurs à l'effort de construction",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6335",
+      "name": "Versements libératoires ouvrant droit à l'exonération de la taxe d'apprentissage",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6338",
+      "name": "Autres",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6351",
+      "name": "Impôts directs (sauf impôts sur les bénéfices)",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6352",
+      "name": "Taxe sur le chiffre d'affaires non récupérables",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6353",
+      "name": "Impôts indirects",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6354",
+      "name": "Droits d'enregistrement et de timbre",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6358",
+      "name": "Autres droits",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6371",
+      "name": "Contribution sociale de solidarité à la charge des sociétés",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6372",
+      "name": "Taxes perçues par les organismes publics internationaux",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6374",
+      "name": "Impôts et taxes exigibles à l'étranger",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6378",
+      "name": "Taxes diverses",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6411",
+      "name": "Salaires, appointements",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6412",
+      "name": "Congés payés",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6413",
+      "name": "Primes et gratifications",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6414",
+      "name": "Indemnités et avantages divers",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6415",
+      "name": "Supplément familial",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6451",
+      "name": "Cotisations à l'Urssaf",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6452",
+      "name": "Cotisations aux mutuelles",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6453",
+      "name": "Cotisations aux caisses de retraites",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6454",
+      "name": "Cotisations à Pôle emploi",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6458",
+      "name": "Cotisations aux autres organismes sociaux",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6471",
+      "name": "Prestations directes",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6472",
+      "name": "Versements au comité social et économique",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6474",
+      "name": "Versements aux autres œuvres sociales",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6475",
+      "name": "Médecine du travail, pharmacie",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6511",
+      "name": "Redevances pour concessions, brevets, licences, marques, procédés, solutions",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6516",
+      "name": "Droits d'auteur et de reproduction",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6518",
+      "name": "Autres droits et valeurs similaires",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6541",
+      "name": "Créances de l'exercice",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6544",
+      "name": "Créances des exercices antérieurs",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6551",
+      "name": "Quote-part de bénéfice transférée - comptabilité du gérant",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6555",
+      "name": "Quote-part de perte supportée - comptabilité des associés non gérants",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6581",
+      "name": "Pénalités sur marchés (et dédits payés sur achats et ventes)",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6582",
+      "name": "Pénalités, amendes fiscales et pénales",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6583",
+      "name": "Malis provenant de clauses d’indexation",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6584",
+      "name": "Lots",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6588",
+      "name": "Opérations de constitution ou liquidation des fiducies",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6611",
+      "name": "Intérêts des emprunts et dettes",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6612",
+      "name": "Charges de la fiducie, résultat de la période",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6615",
+      "name": "Intérêts des comptes courants et des dépôts créditeurs",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6616",
+      "name": "Intérêts bancaires et sur opérations de financement (escompte…)",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6617",
+      "name": "Intérêts des obligations cautionnées",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6618",
+      "name": "Intérêts des autres dettes",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6671",
+      "name": "Valeurs comptables des immobilisations financières cédées",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6672",
+      "name": "Charges nettes sur cessions de titres immobilisés de l’activité de portefeuille",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6673",
+      "name": "Charges nettes sur cessions de valeurs mobilières de placement",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6674",
+      "name": "Charges nettes sur cessions de jetons",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6683",
+      "name": "Mali provenant du rachat par l’entité d’actions et obligations émises par elle-",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6811",
+      "name": "Dotations aux amortissements sur immobilisations incorporelles et corporelles",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6815",
+      "name": "Dotations aux provisions d'exploitation",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6816",
+      "name": "Dotations pour dépréciations des immobilisations incorporelles et corporelles",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6817",
+      "name": "Dotations pour dépréciations des actifs circulants",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6861",
+      "name": "Dotations aux amortissements des primes de remboursement des emprunts",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6862",
+      "name": "Dotations aux amortissements des frais d'émission des emprunts",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6865",
+      "name": "Dotations aux provisions financières",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6866",
+      "name": "Dotations pour dépréciation des éléments financiers",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6871",
+      "name": "Dotations aux amortissements exceptionnels des immobilisations",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6872",
+      "name": "Dotations aux provisions réglementées (immobilisations)",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6873",
+      "name": "Dotations aux provisions réglementées (stocks)",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6874",
+      "name": "Dotations aux autres provisions réglementées",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6875",
+      "name": "Dotations aux provisions exceptionnelles",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6876",
+      "name": "Dotations pour dépréciations exceptionnelles",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6951",
+      "name": "Impôts dus en France",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6952",
+      "name": "Contribution additionnelle à l'impôt sur les bénéfices",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6954",
+      "name": "Impôts dus à l'étranger",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6981",
+      "name": "Intégration fiscale - Charges",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "6989",
+      "name": "Intégration fiscale - Produits",
+      "class": 6,
+      "level": 4
+    },
+    {
+      "number": "7081",
+      "name": "Produits des services exploités dans l'intérêt du personnel",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7082",
+      "name": "Commissions et courtages",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7083",
+      "name": "Locations diverses",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7084",
+      "name": "Mise à disposition de personnel facturée",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7085",
+      "name": "Ports et frais accessoires facturés",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7086",
+      "name": "Bonis sur reprises d'emballages consignés",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7087",
+      "name": "Bonifications obtenues des clients et primes sur ventes",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7088",
+      "name": "Autres produits d'activités annexes (cessions d'approvisionnements)",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7091",
+      "name": "Rabais, remises et ristournes accordés sur ventes de produits finis",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7092",
+      "name": "Rabais, remises et ristournes accordés sur ventes de produits",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7095",
+      "name": "Rabais, remises et ristournes accordés sur études",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7096",
+      "name": "Rabais, remises et ristournes accordés sur prestations de services",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7097",
+      "name": "Rabais, remises et ristournes accordés sur ventes de marchandises",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7098",
+      "name": "Rabais, remises et ristournes accordés sur produits des activités annexes",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7133",
+      "name": "Variation des en-cours de production de biens",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7134",
+      "name": "Variation des en-cours de production de services",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7135",
+      "name": "Variation des stocks de produits",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7511",
+      "name": "Redevances pour concessions, brevets, licences, marques, procédés, solutions",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7516",
+      "name": "Droits d'auteur et de reproduction",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7518",
+      "name": "Autres droits et valeurs similaires",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7551",
+      "name": "Quote-part de perte transférée - comptabilité du gérant",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7555",
+      "name": "Quote-part de bénéfice attribuée - comptabilité des associés non-gérants",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7581",
+      "name": "Dédits et pénalités perçus sur achats et ventes",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7582",
+      "name": "Libéralités reçues",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7583",
+      "name": "Rentrées sur créances amorties",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7584",
+      "name": "Dégrèvements d’impôts autres qu’impôts sur les bénéfices",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7585",
+      "name": "Bonis provenant de clauses d’indexation",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7586",
+      "name": "Lots",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7587",
+      "name": "Indemnités d’assurance",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7588",
+      "name": "Opérations de constitution ou liquidation des fiducies",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7611",
+      "name": "Revenus des titres de participation",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7612",
+      "name": "Produits de la fiducie, résultat de la période",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7616",
+      "name": "Revenus sur autres formes de participation",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7617",
+      "name": "Revenus des créances rattachées à des participations",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7621",
+      "name": "Revenus des titres immobilisés",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7626",
+      "name": "Revenus des prêts",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7627",
+      "name": "Revenus des créances immobilisées",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7631",
+      "name": "Revenus des créances commerciales",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7638",
+      "name": "Revenus des créances diverses",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7671",
+      "name": "Produits des cessions d’immobilisations financières",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7672",
+      "name": "Produits nets sur cessions de titres immobilisés de l’activité de portefeuille",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7673",
+      "name": "Produits nets sur cessions de valeurs mobilières de placement",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7674",
+      "name": "Produits nets sur cessions de jetons",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7683",
+      "name": "Bonis provenant du rachat par l’entreprise d’actions et d’obligations émises par",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7811",
+      "name": "Reprises sur amortissements des immobilisations incorporelles et corporelles",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7815",
+      "name": "Reprises sur provisions d'exploitation",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7816",
+      "name": "Reprises sur dépréciations des immobilisations incorporelles et corporelles",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7817",
+      "name": "Reprises sur dépréciations des actifs circulants",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7865",
+      "name": "Reprises sur provisions financières",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7866",
+      "name": "Reprises sur dépréciations des éléments financiers",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7872",
+      "name": "Reprises sur provisions réglementées (immobilisations)",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7873",
+      "name": "Reprises sur provisions réglementées (stocks)",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7874",
+      "name": "Reprises sur autres provisions réglementées",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7875",
+      "name": "Reprises sur provisions exceptionnelles",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "7876",
+      "name": "Reprises sur dépréciations exceptionnelles",
+      "class": 7,
+      "level": 4
+    },
+    {
+      "number": "10131",
+      "name": "Capital non amorti",
+      "class": 1,
+      "level": 5
+    },
+    {
+      "number": "10132",
+      "name": "Capital amorti",
+      "class": 1,
+      "level": 5
+    },
+    {
+      "number": "16718",
+      "name": "Intérêts courus sur titres participatifs",
+      "class": 1,
+      "level": 5
+    },
+    {
+      "number": "16748",
+      "name": "Intérêts courus sur avances conditionnées",
+      "class": 1,
+      "level": 5
+    },
+    {
+      "number": "16758",
+      "name": "Intérêts courus sur emprunts participatifs",
+      "class": 1,
+      "level": 5
+    },
+    {
+      "number": "20121",
+      "name": "Frais de prospection",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "20122",
+      "name": "Frais de publicité",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "21511",
+      "name": "Installations complexes spécialisées sur sol propre",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "21514",
+      "name": "Installations complexes spécialisées sur sol d'autrui",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "21531",
+      "name": "Installations à caractère spécifique sur sol propre",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "21534",
+      "name": "Installations à caractère spécifique sur sol d'autrui",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "27682",
+      "name": "Intérêts courus sur titres immobilisés (droit de créance)",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "27684",
+      "name": "Intérêts courus sur prêts",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "27685",
+      "name": "Intérêts courus sur dépôts et cautionnements",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "27688",
+      "name": "Intérêts courus sur créances diverses",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "28187",
+      "name": "Amortissement du mali de fusion sur actifs corporels",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "29081",
+      "name": "Dépréciation du mali de fusion sur actifs incorporels",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "29187",
+      "name": "Dépréciation du mali de fusion sur actifs corporels",
+      "class": 2,
+      "level": 5
+    },
+    {
+      "number": "40971",
+      "name": "Fournisseurs d'exploitation",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "40974",
+      "name": "Fournisseurs d'immobilisations",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44551",
+      "name": "TVA à décaisser",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44558",
+      "name": "Taxes assimilées à la TVA",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44562",
+      "name": "TVA sur immobilisations",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44563",
+      "name": "TVA transférée par d'autres entités",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44566",
+      "name": "TVA sur autres biens et services",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44567",
+      "name": "Crédit de TVA à reporter",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44568",
+      "name": "Taxes assimilées à la TVA",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44571",
+      "name": "TVA collectée",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44578",
+      "name": "Taxes assimilées à la TVA",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44581",
+      "name": "Acomptes - Régime simplifié d'imposition",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44583",
+      "name": "Remboursement de taxes sur le chiffre d'affaires demandé",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44584",
+      "name": "TVA récupérée d’avance",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44586",
+      "name": "Taxes sur le chiffre d’affaires sur factures non parvenues",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44587",
+      "name": "Taxes sur le chiffre d’affaires sur factures à établir",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44811",
+      "name": "Charges fiscales sur congés à payer",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "44812",
+      "name": "Charges à payer",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "45611",
+      "name": "Apports en nature",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "45615",
+      "name": "Apports en numéraire",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "45621",
+      "name": "Actionnaires - Capital souscrit et appelé, non versé",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "45625",
+      "name": "Associés - Capital appelé, non versé",
+      "class": 4,
+      "level": 5
+    },
+    {
+      "number": "60221",
+      "name": "Combustibles",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "60222",
+      "name": "Produits d'entretien",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "60223",
+      "name": "Fournitures d'atelier et d'usine",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "60224",
+      "name": "Fournitures de magasin",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "60225",
+      "name": "Fourniture de bureau",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "60261",
+      "name": "Emballages perdus",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "60262",
+      "name": "Malis sur emballage",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "60265",
+      "name": "Emballages récupérables non identifiables",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "60267",
+      "name": "Emballages à usage mixte",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "61636",
+      "name": "sur achats",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "61637",
+      "name": "sur ventes",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "61638",
+      "name": "sur autres biens",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "63511",
+      "name": "Contribution économique territoriale",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "63512",
+      "name": "Taxes foncières",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "63513",
+      "name": "Autres impôts locaux",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "63514",
+      "name": "Taxe sur les véhicules des sociétés",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "63541",
+      "name": "Droits de mutation",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "66116",
+      "name": "Intérêts des emprunts et dettes assimilées",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "66117",
+      "name": "Intérêts des dettes rattachées à des participations",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "66181",
+      "name": "Intérêts des dettes commerciales",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "66188",
+      "name": "Intérêts des dettes diverses",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "68111",
+      "name": "Immobilisations incorporelles et frais d’établissement",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "68112",
+      "name": "Immobilisations corporelles",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "68161",
+      "name": "Immobilisations incorporelles",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "68162",
+      "name": "Immobilisations corporelles",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "68173",
+      "name": "Stocks et en-cours",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "68174",
+      "name": "Créances",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "68662",
+      "name": "Immobilisations financières",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "68665",
+      "name": "Valeurs mobilières de placement",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "68725",
+      "name": "Amortissements dérogatoires",
+      "class": 6,
+      "level": 5
+    },
+    {
+      "number": "71331",
+      "name": "Produits en cours",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "71335",
+      "name": "Travaux en cours",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "71341",
+      "name": "Études en cours",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "71345",
+      "name": "Prestations de services en cours",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "71351",
+      "name": "Produits intermédiaires",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "71355",
+      "name": "Produits finis",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "71358",
+      "name": "Produits résiduels",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "78111",
+      "name": "Immobilisations incorporelles",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "78112",
+      "name": "Immobilisations corporelles",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "78161",
+      "name": "Immobilisations incorporelles",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "78162",
+      "name": "Immobilisations corporelles",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "78173",
+      "name": "Stocks et en-cours",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "78174",
+      "name": "Créances",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "78662",
+      "name": "Immobilisations financières",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "78665",
+      "name": "Valeurs mobilières de placement",
+      "class": 7,
+      "level": 5
+    },
+    {
+      "number": "78725",
+      "name": "Amortissements dérogatoires",
+      "class": 7,
+      "level": 5
+    }
+  ]
+}
